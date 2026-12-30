@@ -118,5 +118,12 @@ return {
 			filetypes = { 'ts', 'js', 'vue' }
 		})
 		vim.lsp.enable("ts_ls")
+
+		--TypeScript
+		vim.lsp.config("rust_analyser", {
+			capabilities = capabilities,
+			filetypes = { 'rs' }
+		})
+		vim.lsp.enable("ts_ls")
 	end,
 }
